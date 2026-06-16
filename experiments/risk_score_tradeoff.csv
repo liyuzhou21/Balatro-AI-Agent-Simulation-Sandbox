@@ -1,0 +1,6 @@
+﻿archetype,average_score_ratio,run_failure_rate,description
+Pair Control,1.15,18.0,Low-risk pair/control line with limited ceiling.
+Economy First,1.25,31.0,Invests in reroll and shop economy but can miss short-term scoring checks.
+Flush Build,1.35,28.0,Needs suit-density support; moderate ceiling and moderate risk.
+Boss Resistant,1.42,16.0,Sacrifices some ceiling for better resistance to boss blinds and bad draws.
+Greedy xMult,1.85,42.0,High xMult ceiling with high bust risk before the build stabilizes.

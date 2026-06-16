@@ -1,0 +1,37 @@
+[
+  {
+    "name": "Beginner",
+    "description": "Prioritizes obvious score increases and learns a lot from post-run feedback.",
+    "base_clear_rate": 32,
+    "review_gain": 16,
+    "safety_gain": 4
+  },
+  {
+    "name": "Stable",
+    "description": "Keeps cash and hand consistency; benefits moderately from feedback.",
+    "base_clear_rate": 58,
+    "review_gain": 8,
+    "safety_gain": 2
+  },
+  {
+    "name": "Greedy",
+    "description": "Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",
+    "base_clear_rate": 44,
+    "review_gain": 5,
+    "safety_gain": 7
+  },
+  {
+    "name": "Wiki-driven",
+    "description": "Follows known synergies and benefits less from generic review panels.",
+    "base_clear_rate": 69,
+    "review_gain": 4,
+    "safety_gain": 2
+  },
+  {
+    "name": "Math optimizer",
+    "description": "Computes marginal returns and probabilities; already close to a stable strategy.",
+    "base_clear_rate": 76,
+    "review_gain": 3,
+    "safety_gain": 1
+  }
+]

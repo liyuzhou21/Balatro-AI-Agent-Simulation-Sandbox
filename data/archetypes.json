@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Pair Control",
+    "average_score_ratio": 1.15,
+    "run_failure_rate": 18,
+    "description": "Low-risk pair/control line with limited ceiling."
+  },
+  {
+    "name": "Economy First",
+    "average_score_ratio": 1.25,
+    "run_failure_rate": 31,
+    "description": "Invests in reroll and shop economy but can miss short-term scoring checks."
+  },
+  {
+    "name": "Flush Build",
+    "average_score_ratio": 1.35,
+    "run_failure_rate": 28,
+    "description": "Needs suit-density support; moderate ceiling and moderate risk."
+  },
+  {
+    "name": "Boss Resistant",
+    "average_score_ratio": 1.42,
+    "run_failure_rate": 16,
+    "description": "Sacrifices some ceiling for better resistance to boss blinds and bad draws."
+  },
+  {
+    "name": "Greedy xMult",
+    "average_score_ratio": 1.85,
+    "run_failure_rate": 42,
+    "description": "High xMult ceiling with high bust risk before the build stabilizes."
+  }
+]

@@ -1,0 +1,112 @@
+{
+  "mode": "expected",
+  "episodes": null,
+  "seed": null,
+  "clear_rates": [
+    {
+      "agent": "Beginner",
+      "scenario": "Base",
+      "clear_rate_pct": 32.0,
+      "agent_description": "Prioritizes obvious score increases and learns a lot from post-run feedback.",
+      "scenario_description": "No additional learning or safety feedback."
+    },
+    {
+      "agent": "Beginner",
+      "scenario": "Review panel",
+      "clear_rate_pct": 48.0,
+      "agent_description": "Prioritizes obvious score increases and learns a lot from post-run feedback.",
+      "scenario_description": "Shows post-run causes of failure and missed growth opportunities."
+    },
+    {
+      "agent": "Beginner",
+      "scenario": "Light safety",
+      "clear_rate_pct": 52.0,
+      "agent_description": "Prioritizes obvious score increases and learns a lot from post-run feedback.",
+      "scenario_description": "Adds light risk hints on top of the review panel."
+    },
+    {
+      "agent": "Stable",
+      "scenario": "Base",
+      "clear_rate_pct": 58.0,
+      "agent_description": "Keeps cash and hand consistency; benefits moderately from feedback.",
+      "scenario_description": "No additional learning or safety feedback."
+    },
+    {
+      "agent": "Stable",
+      "scenario": "Review panel",
+      "clear_rate_pct": 66.0,
+      "agent_description": "Keeps cash and hand consistency; benefits moderately from feedback.",
+      "scenario_description": "Shows post-run causes of failure and missed growth opportunities."
+    },
+    {
+      "agent": "Stable",
+      "scenario": "Light safety",
+      "clear_rate_pct": 68.0,
+      "agent_description": "Keeps cash and hand consistency; benefits moderately from feedback.",
+      "scenario_description": "Adds light risk hints on top of the review panel."
+    },
+    {
+      "agent": "Greedy",
+      "scenario": "Base",
+      "clear_rate_pct": 44.0,
+      "agent_description": "Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",
+      "scenario_description": "No additional learning or safety feedback."
+    },
+    {
+      "agent": "Greedy",
+      "scenario": "Review panel",
+      "clear_rate_pct": 49.0,
+      "agent_description": "Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",
+      "scenario_description": "Shows post-run causes of failure and missed growth opportunities."
+    },
+    {
+      "agent": "Greedy",
+      "scenario": "Light safety",
+      "clear_rate_pct": 56.0,
+      "agent_description": "Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",
+      "scenario_description": "Adds light risk hints on top of the review panel."
+    },
+    {
+      "agent": "Wiki-driven",
+      "scenario": "Base",
+      "clear_rate_pct": 69.0,
+      "agent_description": "Follows known synergies and benefits less from generic review panels.",
+      "scenario_description": "No additional learning or safety feedback."
+    },
+    {
+      "agent": "Wiki-driven",
+      "scenario": "Review panel",
+      "clear_rate_pct": 73.0,
+      "agent_description": "Follows known synergies and benefits less from generic review panels.",
+      "scenario_description": "Shows post-run causes of failure and missed growth opportunities."
+    },
+    {
+      "agent": "Wiki-driven",
+      "scenario": "Light safety",
+      "clear_rate_pct": 75.0,
+      "agent_description": "Follows known synergies and benefits less from generic review panels.",
+      "scenario_description": "Adds light risk hints on top of the review panel."
+    },
+    {
+      "agent": "Math optimizer",
+      "scenario": "Base",
+      "clear_rate_pct": 76.0,
+      "agent_description": "Computes marginal returns and probabilities; already close to a stable strategy.",
+      "scenario_description": "No additional learning or safety feedback."
+    },
+    {
+      "agent": "Math optimizer",
+      "scenario": "Review panel",
+      "clear_rate_pct": 79.0,
+      "agent_description": "Computes marginal returns and probabilities; already close to a stable strategy.",
+      "scenario_description": "Shows post-run causes of failure and missed growth opportunities."
+    },
+    {
+      "agent": "Math optimizer",
+      "scenario": "Light safety",
+      "clear_rate_pct": 80.0,
+      "agent_description": "Computes marginal returns and probabilities; already close to a stable strategy.",
+      "scenario_description": "Adds light risk hints on top of the review panel."
+    }
+  ]
+}

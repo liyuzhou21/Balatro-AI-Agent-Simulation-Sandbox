@@ -1,0 +1,16 @@
+﻿agent,scenario,clear_rate_pct,agent_description,scenario_description
+Beginner,Base,32.0,Prioritizes obvious score increases and learns a lot from post-run feedback.,No additional learning or safety feedback.
+Beginner,Review panel,48.0,Prioritizes obvious score increases and learns a lot from post-run feedback.,Shows post-run causes of failure and missed growth opportunities.
+Beginner,Light safety,52.0,Prioritizes obvious score increases and learns a lot from post-run feedback.,Adds light risk hints on top of the review panel.
+Stable,Base,58.0,Keeps cash and hand consistency; benefits moderately from feedback.,No additional learning or safety feedback.
+Stable,Review panel,66.0,Keeps cash and hand consistency; benefits moderately from feedback.,Shows post-run causes of failure and missed growth opportunities.
+Stable,Light safety,68.0,Keeps cash and hand consistency; benefits moderately from feedback.,Adds light risk hints on top of the review panel.
+Greedy,Base,44.0,"Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",No additional learning or safety feedback.
+Greedy,Review panel,49.0,"Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",Shows post-run causes of failure and missed growth opportunities.
+Greedy,Light safety,56.0,"Chases high xMult ceiling and rare synergy, so safety hints help reduce busts.",Adds light risk hints on top of the review panel.
+Wiki-driven,Base,69.0,Follows known synergies and benefits less from generic review panels.,No additional learning or safety feedback.
+Wiki-driven,Review panel,73.0,Follows known synergies and benefits less from generic review panels.,Shows post-run causes of failure and missed growth opportunities.
+Wiki-driven,Light safety,75.0,Follows known synergies and benefits less from generic review panels.,Adds light risk hints on top of the review panel.
+Math optimizer,Base,76.0,Computes marginal returns and probabilities; already close to a stable strategy.,No additional learning or safety feedback.
+Math optimizer,Review panel,79.0,Computes marginal returns and probabilities; already close to a stable strategy.,Shows post-run causes of failure and missed growth opportunities.
+Math optimizer,Light safety,80.0,Computes marginal returns and probabilities; already close to a stable strategy.,Adds light risk hints on top of the review panel.

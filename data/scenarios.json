@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Base",
+    "review_panel": false,
+    "light_safety": false,
+    "description": "No additional learning or safety feedback."
+  },
+  {
+    "name": "Review panel",
+    "review_panel": true,
+    "light_safety": false,
+    "description": "Shows post-run causes of failure and missed growth opportunities."
+  },
+  {
+    "name": "Light safety",
+    "review_panel": true,
+    "light_safety": true,
+    "description": "Adds light risk hints on top of the review panel."
+  }
+]
